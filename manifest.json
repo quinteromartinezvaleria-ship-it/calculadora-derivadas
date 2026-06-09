@@ -1,0 +1,15 @@
+{
+    "name": "Derivadas Directas",
+    "short_name": "Derivadas",
+    "start_url": "./derivadas.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2b6cb0",
+    "icons": [
+        {
+            "src": "icono.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
